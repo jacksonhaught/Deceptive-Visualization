@@ -68,13 +68,14 @@ button {
 
 .article-meta {
   display: flex;
+  width: min(100%, 46rem);
   align-items: baseline;
   justify-content: space-between;
   gap: clamp(1rem, 4vw, 3rem);
-  margin-top: clamp(0.45rem, 1vw, 0.65rem);
+  margin: clamp(0.45rem, 1vw, 0.65rem) 0 0;
   color: var(--muted);
-  font-size: clamp(0.78rem, 1.25vw, 0.95rem);
-  line-height: 1.25;
+  font-size: clamp(1rem, 1.55vw, 1.18rem);
+  line-height: 1.65;
 }
 
 .article-meta p {
@@ -762,3 +763,15 @@ h1 {
   }
 
 }
+
+
+
+
+
+
+
+
+
+
+
+
