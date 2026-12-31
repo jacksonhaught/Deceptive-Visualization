@@ -50,12 +50,35 @@ button {
   padding: clamp(1rem, 3vw, 2rem) 0 clamp(0.5rem, 1.4vw, 0.75rem);
 }
 
+.article-title-block {
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
 .article-title {
   max-width: none;
+  margin: 0;
   font-size: clamp(1.15rem, 4.5vw, 3rem);
   letter-spacing: -0.04em;
   line-height: 1.05;
+  text-align: center;
   white-space: nowrap;
+}
+
+.article-meta {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: clamp(1rem, 4vw, 3rem);
+  margin-top: clamp(0.45rem, 1vw, 0.65rem);
+  color: var(--muted);
+  font-size: clamp(0.78rem, 1.25vw, 0.95rem);
+  line-height: 1.25;
+}
+
+.article-meta p {
+  margin: 0;
 }
 
 .article-intro {
